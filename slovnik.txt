@@ -86055,6 +86055,10 @@ lapkať
 lapkou
 lapky
 lapká
+metax
+metaxe
+metaveda
+metavede
 laplaceovskej
 laplaceovskou
 laplaceovsky
@@ -619862,6 +619866,7 @@ mečavejšie
 mečavejší
 mečavo
 mečavý
+mečaví
 mečať
 mečbal
 mečbalmi
